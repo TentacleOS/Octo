@@ -1,0 +1,13 @@
+"scripts": {
+    "start": "node dist/index.js",
+    "dev": "ts-node-dev --respawn --transpile-only src/index.ts",
+    "build": "tsc",
+    "test": "jest",
+    "lint": "eslint src/**/*.ts",
+    "format": "prettier --write src/**/*.ts",
+    "logs": "tail -f logs/tentacleos.log",
+    "clean": "rm -rf dist logs tmp && npm run format",
+    "validate": "bash validate-setup.sh",
+    "start-ui": "cd tentacle-ui && npm start",
+    "setup": "node dist/index.js setup"
+  },
